@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.4.1] - 23.12.2026
+- **bump** dependencies, by @dependabot
+
+---
+
 ## [1.4.0] - 12.09.2026
 - **add** connection filtering by user, by @oiahoon
 - **bump** dependencies, by @dependabot
